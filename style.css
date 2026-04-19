@@ -1,0 +1,24 @@
+/* Center align h1, div, and p */
+h1, div, p {
+    text-align: center;
+}
+
+/* HTML background color */
+html {
+    background-color: white;
+}
+
+/* Body styling */
+body {
+    background-color: lightblue;
+    width: 600px;
+    margin: auto; /* centers the body on the page */
+    border: 2px dotted grey;
+}
+
+/* Hometown styling (use a class or id in your HTML) */
+.hometown {
+    font-family: Tahoma;
+    color: red;
+    font-size: 40px;
+}
